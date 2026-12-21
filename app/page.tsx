@@ -1,30 +1,11 @@
 "use client";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { Flow } from "./flow";
 import { cases, path, tracks, type Case, type TrackId } from "./data";
 
 const EMAIL = "coulibalydavid31@gmail.com";
 const ids = Object.keys(tracks) as TrackId[];
-
-function Flow({ flow }: { flow: NonNullable<Case["flow"]> }) {
-  return (
-    <figure className="flow">
-      <ol>
-        {flow.columns.map((nodes, i) => (
-          <li key={i}>
-            {nodes.map(([name, detail]) => (
-              <div className="node" key={name}>
-                <strong>{name}</strong>
-                <span>{detail}</span>
-              </div>
-            ))}
-          </li>
-        ))}
-      </ol>
-      <figcaption>{flow.note}</figcaption>
-    </figure>
-  );
-}
 
 function Bars({ bars }: { bars: NonNullable<Case["bars"]> }) {
   const max = Math.max(...bars.map((b) => b.seconds));
