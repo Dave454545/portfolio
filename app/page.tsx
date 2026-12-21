@@ -28,29 +28,29 @@ const personalInfo = {
   name: "Daouda David COULIBALY",
   alias: "Dave454545",
   title: "Ingénieur d'État en Réseaux Intelligents & Cybersécurité",
-  location: "Toulouse, France",
+  location: "Casablanca, Maroc",
   email: "coulibalydavid31@gmail.com",
-  phone: "+33 7 53 29 02 44",
-  about: "Actuellement en dernière année du cycle d'Ingénieur d'État, et en stage de recherche au LAAS-CNRS. Je développe un fort intérêt pour l'architecture des systèmes distribués, la cybersécurité et l'optimisation des ressources informatiques. Mon but : bâtir des infrastructures critiques, résilientes et invulnérables."
+  phone: "+212 6 18 50 98 10",
+  about: "Diplômé de l'ENSA Khouribga en 2026, je cherche un premier poste en DevOps, Cloud ou cybersécurité à Casablanca ou Rabat. Disponible immédiatement. J'ai fait mon stage de fin d'études au LAAS-CNRS, où j'ai déployé 5 clusters Kubernetes et réduit un temps de déploiement de 199 à 14 secondes."
 };
 
 const experience = [
   {
-    role: "Chercheur Orchestration Cloud & Optimisation",
+    role: "Stagiaire ingénieur Cloud & Kubernetes (PFE)",
     company: "LAAS-CNRS",
     location: "Toulouse, France",
     date: "Fév. 2026 - Août 2026",
-    desc: "Conception et implémentation d'algorithmes d'optimisation (génétiques et métaheuristiques) pour le placement dynamique de services réseaux (VNF). Déploiement Edge/Cloud (Kubernetes, OSM) et Green Networking."
+    desc: "Déploiement et supervision de 5 clusters Kubernetes avec OpenStack, Open Source MANO et Prometheus. Temps de déploiement réduit de 199 s à 14 s. Placement dynamique et migration de services réseau entre clusters, en Python."
   },
   {
-    role: "Ingénieur Full Stack & Sécurité",
+    role: "Stagiaire ingénieur Full Stack & Sécurité",
     company: "INNOV CENTER",
     location: "Casablanca, Maroc",
     date: "Juil. 2025 - Sept. 2025",
     desc: "Implémentation de mécanismes de sécurité avancés (JWT, AES) sur architecture Spring Boot. Audits SAST et correction proactive des vulnérabilités (OWASP Top 10)."
   },
   {
-    role: "Analyste Cybersécurité (Blue Team / Offensif)",
+    role: "Stagiaire analyste cybersécurité (Blue Team / SOC)",
     company: "ISMACORP",
     location: "Bamako, Mali",
     date: "Août 2024 - Sept. 2024",
@@ -684,7 +684,7 @@ export default function App() {
                 {/* SNIPER DOWNLOAD BUTTON - MAP TRIGGER */}
                 <div className="relative group w-full sm:w-auto">
                   <a 
-                    href="/CV these.pdf" 
+                    href="/CV_David_Coulibaly.pdf" 
                     download="CV_Daouda_David_COULIBALY.pdf" 
                     onClick={() => triggerMapChange('red', 'ALERTE : VOL DE DONNÉES DETECTÉ. MODE RED TEAM ENGAGÉ.')}
                     className="sniper-btn w-full sm:w-auto px-6 py-3 bg-black/50 backdrop-blur border border-red-600 hover:bg-red-950/40 text-red-500 hover:text-red-400 transition-all shadow-[0_0_15px_rgba(255,0,0,0.2)] hover:shadow-[0_0_25px_rgba(255,0,0,0.6)] flex items-center justify-center gap-2 rounded-sm z-20"
