@@ -46,7 +46,7 @@ function Bars({ bars }: { bars: NonNullable<Case["bars"]> }) {
 
 function CaseStudy({ c }: { c: Case }) {
   return (
-    <article className="case">
+    <article className="card case">
       <header>
         <p className="context">{c.context}</p>
         <h3>{c.title}</h3>
@@ -101,24 +101,51 @@ export default function Home() {
       </nav>
 
       <main>
-        <section id="accueil" className="hero">
-          <div className="hero-text">
-            <h1>Ingénieur Cloud, Réseaux et Cybersécurité</h1>
-            <p className="lead">
+        <section id="accueil" className="bento">
+          <div className="card wide tall intro">
+            <h1>David Coulibaly, ingénieur Cloud, Réseaux et Cybersécurité</h1>
+            <p>
               Je déploie des infrastructures, et j&apos;aime comprendre pourquoi elles tombent en panne. Diplômé de l&apos;ENSA
               Khouribga en 2026, je cherche un premier poste à Casablanca ou Rabat.
             </p>
             <p className="available">Disponible immédiatement</p>
+            <p className="actions">
+              <a className="button" href={track.cv} download>Télécharger mon CV</a>
+              <a className="button soft" href={`mailto:${EMAIL}`}>M&apos;écrire</a>
+            </p>
           </div>
-          <Image
-            className="portrait"
-            src="/david-coulibaly.jpg"
-            alt="Portrait de David Coulibaly, bras croisés, en cravate"
-            width={1000}
-            height={1250}
-            sizes="(max-width: 800px) 60vw, 380px"
-            preload
-          />
+          <div className="card tall photo">
+            <Image
+              src="/david-coulibaly.jpg"
+              alt="Portrait de David Coulibaly, bras croisés, en cravate"
+              width={1000}
+              height={1250}
+              sizes="(max-width: 1000px) 50vw, 290px"
+              preload
+            />
+          </div>
+          <div className="card blue">
+            <h2>Clusters Kubernetes déployés</h2>
+            <p className="number">5</p>
+          </div>
+          <div className="card peach">
+            <h2>Machines surveillées par le SOC</h2>
+            <p className="number">50+</p>
+          </div>
+          <div className="card wide navy">
+            <h2>Un service déployé 14 fois plus vite</h2>
+            <p>LAAS-CNRS, audit des charts Helm</p>
+            <Bars bars={cases.laas.bars!} />
+          </div>
+          <a className="card link" href="https://moncv.kreativacademy.com" target="_blank" rel="noopener noreferrer">
+            <h2>MonCV</h2>
+            <p>Mon application en ligne, sur un serveur que j&apos;administre moi-même.</p>
+            <span className="go">Voir le site</span>
+          </a>
+          <div className="card green">
+            <h2>Certifications</h2>
+            <p>Cisco CCNA<br />Cisco CyberOps Associate<br />Fortinet NSE</p>
+          </div>
         </section>
 
         <section className="picker" aria-labelledby="picker-title">
@@ -130,7 +157,7 @@ export default function Home() {
               </button>
             ))}
           </div>
-          <div className="panel" aria-live="polite">
+          <div className="card panel" aria-live="polite">
             <p className="pitch">{track.pitch}</p>
             <ul className="skills">
               {track.skills.map((s) => (
@@ -138,12 +165,7 @@ export default function Home() {
               ))}
             </ul>
             <p className="actions">
-              <a className="button" href={track.cv} download>
-                Télécharger le CV {track.label}
-              </a>
-              <a className="button ghost" href={`mailto:${EMAIL}`}>
-                M&apos;écrire
-              </a>
+              <a className="button" href={track.cv} download>Télécharger le CV {track.label}</a>
             </p>
           </div>
         </section>
@@ -157,6 +179,7 @@ export default function Home() {
 
         <section id="parcours" className="path">
           <h2>Parcours</h2>
+          <div className="card">
           <ol>
             {path.map((p) => (
               <li key={p.what}>
@@ -176,9 +199,10 @@ export default function Home() {
             <dt>Langues</dt>
             <dd>Français courant, anglais professionnel, bambara</dd>
           </dl>
+          </div>
         </section>
 
-        <section id="contact" className="contact">
+        <section id="contact" className="card navy contact">
           <h2>Un poste à pourvoir&nbsp;? Parlons-en.</h2>
           <a className="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
           <p className="links">
