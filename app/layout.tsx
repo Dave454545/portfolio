@@ -1,33 +1,26 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Bricolage_Grotesque, IBM_Plex_Mono, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+const display = Bricolage_Grotesque({ variable: "--font-display", subsets: ["latin"] });
+const body = Instrument_Sans({ variable: "--font-body", subsets: ["latin"] });
+const mono = IBM_Plex_Mono({ variable: "--font-mono", subsets: ["latin"], weight: ["400", "500"] });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const title = "David Coulibaly | Ingénieur Cloud, Réseaux & Cybersécurité";
+const description =
+  "Ingénieur diplômé de l'ENSA Khouribga, à Casablanca. Kubernetes, DevOps, SOC et réseaux. Disponible immédiatement.";
 
 export const metadata: Metadata = {
-  title: "David Coulibaly | Ingénieur DevOps & Cybersécurité",
-  description: "Portfolio de David Coulibaly, ingénieur en réseaux et cybersécurité à Casablanca : Kubernetes, DevOps, SOC. Disponible immédiatement.",
+  metadataBase: new URL("https://davidportfolio.kreativacademy.com"),
+  title,
+  description,
+  openGraph: { title, description, url: "/", locale: "fr_FR", type: "website", images: ["/david-coulibaly.jpg"] },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="fr"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="fr" className={`${display.variable} ${body.variable} ${mono.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }
