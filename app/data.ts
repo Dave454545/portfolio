@@ -68,7 +68,7 @@ export const cases: Record<CaseId, Case> = {
       { label: "Avant", seconds: 199 },
       { label: "Après", seconds: 14 },
     ],
-    links: [{ label: "Scripts d'installation sur GitHub", href: "https://github.com/Dave454545/osm-install-scripts" }],
+    links: [{ label: "Scripts d'installation OSM, par Alexandre Sabbadin (GitHub)", href: "https://github.com/Dave454545/osm-install-scripts" }],
   },
   moncv: {
     title: "Une application que j'ai créée, hébergée et sécurisée",

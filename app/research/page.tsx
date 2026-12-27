@@ -57,7 +57,7 @@ export default function Research() {
             <p className="available">Looking for a PhD position, available immediately</p>
             <p className="actions">
               <a className="button" href={THESIS}>Read my MSc thesis (PDF)</a>
-              <a className="button soft" href={CODE}>See the code</a>
+              <a className="button soft" href={CODE}>Install scripts by A. Sabbadin</a>
             </p>
           </div>
           <div className="card tall photo">
@@ -160,7 +160,7 @@ export default function Research() {
           <a className="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
           <p className="links">
             <a href={THESIS}>MSc thesis (PDF, in French, with an English abstract)</a>
-            <a href={CODE}>Code on GitHub</a>
+            <a href={CODE}>Install scripts (A. Sabbadin)</a>
             <a href="https://www.linkedin.com/in/daouda-david-coulibaly-401b01242">LinkedIn</a>
             {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
             <a href="/" hrefLang="fr">Other projects (in French)</a>
