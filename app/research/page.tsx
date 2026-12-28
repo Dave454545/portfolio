@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Flow } from "../flow";
 
 const EMAIL = "coulibalydavid31@gmail.com";
+const SUMMARY = "/Research_Summary_David_Coulibaly.pdf";
 const THESIS = "/Memoire_PFE_David_Coulibaly.pdf";
 const CODE = "https://github.com/Dave454545/osm-install-scripts";
 
@@ -56,8 +57,8 @@ export default function Research() {
             </p>
             <p className="available">Looking for a PhD position, available immediately</p>
             <p className="actions">
-              <a className="button" href={THESIS}>Read my MSc thesis (PDF)</a>
-              <a className="button soft" href={CODE}>Install scripts by A. Sabbadin</a>
+              <a className="button" href={SUMMARY}>Read the 2-page summary (PDF)</a>
+              <a className="button soft" href={THESIS}>Full thesis (PDF, in French)</a>
             </p>
           </div>
           <div className="card tall photo">
@@ -159,6 +160,7 @@ export default function Research() {
           <h2>Let&apos;s talk about research</h2>
           <a className="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
           <p className="links">
+            <a href={SUMMARY}>Research summary (PDF, 2 pages)</a>
             <a href={THESIS}>MSc thesis (PDF, in French, with an English abstract)</a>
             <a href={CODE}>Install scripts (A. Sabbadin)</a>
             <a href="https://www.linkedin.com/in/daouda-david-coulibaly-401b01242">LinkedIn</a>
