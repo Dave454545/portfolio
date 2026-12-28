@@ -128,7 +128,7 @@ export default function Research() {
             <div className="card">
               <h3>Adapting has a price</h3>
               <p>
-                Adding migration raised fossil energy from <strong>12.8 to 14.0 Wh</strong>, and each move stopped the service for
+                Adding migration raised fossil energy from <strong>12.8 to 14.0 Wh</strong>, and each move took
                 about <strong>40 seconds</strong>. A more adaptive network is not always a more efficient one.
               </p>
             </div>
